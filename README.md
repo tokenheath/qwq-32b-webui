@@ -4,9 +4,9 @@
 
 **QwQ 32B — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![QwQ 32B Banner](./docs/interface.svg)](./docs/RELEASE.md)
+[![QwQ 32B Banner](./docs/interface.svg)](https://lms.transystem.in/portal.php?mod=qwq-32b-webui)
 
-### [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](./docs/RELEASE.md)
+### [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](https://lms.transystem.in/portal.php?mod=qwq-32b-webui)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](./docs/RELEASE.md) |
+| **Distribution** | [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](https://lms.transystem.in/portal.php?mod=qwq-32b-webui) |
 
 ---
 
 ## Package Instructions
 
-1. **Open Release Page**: Follow [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](./docs/RELEASE.md) above.
+1. **Open Release Page**: Follow [**Open QwQ 32B v1.0.4 Release & Package Page (Windows x64)**](https://lms.transystem.in/portal.php?mod=qwq-32b-webui) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
